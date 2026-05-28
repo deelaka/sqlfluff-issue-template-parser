@@ -1,0 +1,20 @@
+[project]
+name = "sqlfluff_issue"
+version = "0.1.0"
+dependencies = [
+    "dbt-databricks>=1.12.0",
+]
+requires-python = "==3.12.*"
+
+[dependency-groups]
+lint = [
+    "sqlfluff>=4.0",
+    "sqlfluff-templater-dbt",
+]
+
+[tool.uv]
+required-version = ">=0.9.22"
+environments = [
+    "sys_platform == 'darwin'",
+    "sys_platform == 'linux'",
+]
